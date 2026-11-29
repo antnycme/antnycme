@@ -8,7 +8,7 @@ I am a self-taught Security+ Certified Help Desk Specialist working to build my 
 
 My experience on the Help Desk has developed my passion for cybersecurity, and I am now eager to transition into this field, specifically to join a Security Operations Center (SOC) as an Analyst.
 
-## Skills
+## Skills & Projects
 
 Threat Detection/File Analysis  - [File Checker](https://github.com/antnycme/CyberSecurity---File-Checker)
 
